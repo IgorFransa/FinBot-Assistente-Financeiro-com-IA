@@ -67,3 +67,36 @@ O FinBot nasceu da necessidade de democratizar o acesso a informações financei
 ---
 
 ## 📁 Estrutura do Repositório
+
+finbot/
+├── backend/ # Código do servidor Python
+│ ├── app/ # Módulos principais
+│ │ ├── api/ # Rotas e endpoints
+│ │ ├── core/ # Configurações e segurança
+│ │ ├── models/ # Modelos SQLAlchemy e schemas Pydantic
+│ │ ├── services/ # Lógica de negócio (OpenAI, cálculos, base de conhecimento)
+│ │ └── utils/ # Funções auxiliares
+│ ├── scripts/ # Scripts utilitários (seed, geração de embeddings)
+│ ├── tests/ # Testes automatizados
+│ └── requirements.txt # Dependências Python
+├── frontend/ # Código do cliente React
+│ ├── public/ # Arquivos estáticos
+│ ├── src/ # Componentes, serviços e estilos
+│ └── package.json # Dependências Node
+├── database/ # Scripts SQL e migrações
+│ ├── migrations/ # Arquivos .sql versionados
+│ └── README.md # Instruções do banco
+├── docs/ # Documentação detalhada das etapas do desafio
+│ ├── etapa1_documentacao.md
+│ ├── etapa2_base_conhecimento.md
+│ ├── etapa3_prompts.md
+│ ├── etapa4_aplicacao.md
+│ ├── etapa5_metricas.md
+│ └── etapa6_pitch.md
+├── notebooks/ # Jupyter notebooks para experimentação
+├── .env.example # Exemplo de variáveis de ambiente
+├── .gitignore # Arquivos ignorados pelo Git
+├── LICENSE # Licença MIT
+└── README.md # Você está aqui!
+
+Nota importante: O FinBot é um projeto educacional e não substitui aconselhamento financeiro profissional. Sempre consulte um especialista antes de tomar decisões financeiras.
