@@ -99,4 +99,58 @@ finbot/
 ├── LICENSE # Licença MIT
 └── README.md # Você está aqui!
 
-Nota importante: O FinBot é um projeto educacional e não substitui aconselhamento financeiro profissional. Sempre consulte um especialista antes de tomar decisões financeiras.
+
+
+
+## 🚀 Como executar o projeto localmente
+
+### Pré-requisitos
+
+- Python 3.10 ou superior
+- Node.js 18+ e npm
+- PostgreSQL 15+ com a extensão `pgvector` instalada ([instruções](https://github.com/pgvector/pgvector))
+- Conta na [OpenAI](https://platform.openai.com/) com chave de API
+
+### Passo a passo
+
+1. **Clone o repositório**
+   ```bash
+   git clone https://github.com/seu-usuario/finbot-assistente-financeiro.git
+   cd finbot-assistente-financeiro
+
+
+  ## Configure o banco de dados
+psql -U seu_usuario -d finbot_db -f database/migrations/001_create_tables.sql
+psql -U seu_usuario -d finbot_db -f database/migrations/002_enable_pgvector.sql
+
+🤝 Contribuição
+Contribuições são bem-vindas! Se você quiser melhorar o FinBot, siga os passos:
+
+Faça um fork do projeto
+
+Crie uma branch para sua feature (git checkout -b feature/nova-funcionalidade)
+
+Commit suas mudanças (git commit -m 'Adiciona nova funcionalidade')
+
+Faça push para a branch (git push origin feature/nova-funcionalidade)
+
+Abra um Pull Request
+
+Por favor, certifique-se de que os testes passam e de que a documentação foi atualizada.
+
+📄 Licença
+Este projeto está licenciado sob a licença MIT – veja o arquivo LICENSE para mais detalhes.
+
+✨ Autores
+Igor Fransa – @fransaigor
+
+🙏 Agradecimentos
+OpenAI pela API incrível
+
+FastAPI pela facilidade no desenvolvimento
+
+React pela flexibilidade no frontend
+
+pgvector pela busca semântica no PostgreSQL
+
+Nota: Este assistente é apenas para fins educacionais e de demonstração. Não fornece aconselhamento financeiro profissional. Consulte sempre um especialista antes de tomar decisões de investimento.
